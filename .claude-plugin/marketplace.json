@@ -1,0 +1,12 @@
+{
+  "name": "ronyhu",
+  "description": "Claude Code plugins by ronyhu",
+  "owner": { "name": "ronyhu" },
+  "plugins": [
+    {
+      "name": "spec-check",
+      "source": "./",
+      "description": "Checks that a pull request implements what its linked issue asked for"
+    }
+  ]
+}

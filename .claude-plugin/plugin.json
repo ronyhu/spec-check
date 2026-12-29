@@ -1,0 +1,7 @@
+{
+  "name": "spec-check",
+  "description": "Checks that a pull request implements what its linked issue asked for",
+  "version": "0.1.0",
+  "author": { "name": "ronyhu", "url": "https://github.com/ronyhu" },
+  "repository": "https://github.com/ronyhu/spec-check"
+}
